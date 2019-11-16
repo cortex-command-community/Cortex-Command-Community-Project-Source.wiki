@@ -1,17 +1,17 @@
-# RECOMMENDED VISUAL STUDIO PLUGINS #
+# Recommended Visual Studio Plugins
 * [CodeMaid](http://www.codemaid.net/)
 
-# USEFUL LINKS #
+# Useful Links #
 * [Gorilla Audio Documentation](https://drive.google.com/drive/u/0/folders/0BxiQb1xV09bFSmlhYTJYRVdlUlk)
 * [Allegro Documentation](https://liballeg.org/stabledocs/en/allegro.html)
 * [Sol3 Documentation (our potential future luabinding solution)](https://sol2.readthedocs.io/en/latest/index.html)
 * [Old CC Version Lua Data Objects](http://wiki.datarealms.com/LuaDocs/Index)
 
-# USEFUL INFORMATION #
+# Useful Information
 * *C++ Version:* C++98
 * *Allegro Version:* 4.4.2.1
 
-# IMPORTANT BUILD INFORMATION AND LIMITATIONS #
+# Important Build Information and Limitations
 **This information may be out of date, take it with a grain of salt**
 
 Tested to build only with Visual Studio 2017 for Win32 platform with Visual Studio 2013 toolset installed (You may need to install full VS 2013). Almost builds with modern toolchains in VS 2017 and VS 2019, but there's some incompatibility in Luabind which fails to compile. Other than that should be fine. **NOTE: This may not be the case, I believe it works just fine with only VS 2017**
