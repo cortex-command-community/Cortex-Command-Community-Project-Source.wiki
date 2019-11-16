@@ -12,8 +12,6 @@
 * *Allegro Version:* 4.4.2.1
 
 # Important Build Information and Limitations
-**This information may be out of date, take it with a grain of salt**
-
 * Linux and MacOS builds are not currently directly supported. There are various projects to build for linux which seem to have been successful. See CCOSS forks for more details.
 
 * All source and binary dependencies required to build the project are included.
