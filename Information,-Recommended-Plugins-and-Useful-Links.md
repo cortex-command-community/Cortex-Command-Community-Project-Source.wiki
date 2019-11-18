@@ -1,4 +1,4 @@
-# Recommended Plugins (VS 2017 Community Edition)
+# Recommended VS 2017 Plugins
 * [CodeMaid](http://www.codemaid.net/) - Provides a function list and code cleaning tools
 * [CppTripleSlash](https://marketplace.visualstudio.com/items?itemName=tcbhat.CppTripleSlash-xmldoccommentsforc) - Provides a shortcut for auto-generating comment blocks we can use for our documentation
 
