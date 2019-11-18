@@ -1,5 +1,6 @@
-# Recommended Visual Studio Plugins
-* [CodeMaid](http://www.codemaid.net/)
+# Recommended Plugins (VS 2017 Community Edition)
+* [CodeMaid](http://www.codemaid.net/) - Provides a function list and code cleaning tools
+* [CppTripleSlash](https://marketplace.visualstudio.com/items?itemName=tcbhat.CppTripleSlash-xmldoccommentsforc) - Provides a shortcut for auto-generating comment blocks we can use for our documentation
 
 # Useful Links #
 * [Gorilla Audio Documentation](https://drive.google.com/drive/u/0/folders/0BxiQb1xV09bFSmlhYTJYRVdlUlk)
