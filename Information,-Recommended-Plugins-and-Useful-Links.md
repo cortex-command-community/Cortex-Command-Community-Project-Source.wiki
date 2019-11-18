@@ -3,10 +3,11 @@
 * [CppTripleSlash](https://marketplace.visualstudio.com/items?itemName=tcbhat.CppTripleSlash-xmldoccommentsforc) - Provides a shortcut for auto-generating comment blocks we can use for our documentation
 
 # Useful Links #
-* [Gorilla Audio Documentation](https://drive.google.com/drive/u/0/folders/0BxiQb1xV09bFSmlhYTJYRVdlUlk)
-* [Allegro Documentation](https://liballeg.org/stabledocs/en/allegro.html)
-* [Sol3 Documentation (our potential future luabinding solution)](https://sol2.readthedocs.io/en/latest/index.html)
-* [Old CC Version Lua Data Objects](http://wiki.datarealms.com/LuaDocs/Index)
+* [Doxygen Documentation](http://www.doxygen.nl/manual/index.html) - Our documentation generation tool. Look in the *Documenting the code* section if you need examples.
+* [Gorilla Audio Documentation](https://drive.google.com/drive/u/0/folders/0BxiQb1xV09bFSmlhYTJYRVdlUlk) - Our audio library. This link also contains the binaries and source for it
+* [Allegro Documentation](https://liballeg.org/stabledocs/en/allegro.html) - Our drawing library. As mentioned below we use a slightly customized version of it
+* [Sol3 Documentation](https://sol2.readthedocs.io/en/latest/index.html) - Our potential future lua-binding solution
+* [Old CC Version Lua Data Objects](http://wiki.datarealms.com/LuaDocs/Index) - The old DRL wiki for CC lua objects. It won't be perfectly up-to-date but it can still be useful for its ease-of-access
 
 # Useful Information
 * *C++ Version:* C++98
