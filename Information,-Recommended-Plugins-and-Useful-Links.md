@@ -5,10 +5,11 @@
 
 # Useful Links #
 * [Doxygen Documentation](http://www.doxygen.nl/manual/index.html) - Our documentation generation tool. Look in the *Documenting the code* section if you need examples.
-* [FMOD Documentation](https://fmod.com/resources/documentation-api?version=2.0&page=welcome.html) - Documentation and whitepapers for our audio library.
-* [Allegro Documentation](https://liballeg.org/stabledocs/en/allegro.html) - Our drawing library. As mentioned below we use a slightly customized version of it
+* [FMOD Documentation](https://fmod.com/resources/documentation-api?version=2.0&page=welcome.html) - Our audio library
+* [Allegro Documentation](https://liballeg.org/stabledocs/en/allegro.html) - Our drawing library, as mentioned below we use a slightly customized version of it
+* [Luabind Documentation](https://github.com/luabind/luabind/wiki/Docs) - Our current lua-binding solution
 * [Sol3 Documentation](https://sol2.readthedocs.io/en/latest/index.html) - Our potential future lua-binding solution
-* [Old CC Version Lua Data Objects](http://wiki.datarealms.com/LuaDocs/Index) - The old DRL wiki for CC lua objects. It won't be perfectly up-to-date but it can still be useful for its ease-of-access
+* [Old CC Version Lua Data Objects](http://wiki.datarealms.com/LuaDocs/Index) - The old DRL wiki for CC lua objects; it won't be perfectly up-to-date but it can still be useful for its ease-of-access
 
 # Useful Information
 * *C++ Version:* C++14
