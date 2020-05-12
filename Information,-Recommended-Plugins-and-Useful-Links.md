@@ -5,7 +5,7 @@
 
 # Useful Links #
 * [Doxygen Documentation](http://www.doxygen.nl/manual/index.html) - Our documentation generation tool. Look in the *Documenting the code* section if you need examples.
-* [Gorilla Audio Documentation](https://drive.google.com/drive/u/0/folders/0BxiQb1xV09bFSmlhYTJYRVdlUlk) - Our audio library. This link also contains the binaries and source for it
+* [FMOD Audio Documentation](https://fmod.com/resources/documentation-api?version=2.0&page=welcome.html) - Documentation for our audio library.
 * [Allegro Documentation](https://liballeg.org/stabledocs/en/allegro.html) - Our drawing library. As mentioned below we use a slightly customized version of it
 * [Sol3 Documentation](https://sol2.readthedocs.io/en/latest/index.html) - Our potential future lua-binding solution
 * [Old CC Version Lua Data Objects](http://wiki.datarealms.com/LuaDocs/Index) - The old DRL wiki for CC lua objects. It won't be perfectly up-to-date but it can still be useful for its ease-of-access
