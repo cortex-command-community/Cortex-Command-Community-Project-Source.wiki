@@ -13,6 +13,7 @@
 # Useful Information
 * *C++ Version:* C++14
 * *Allegro Version:* 4.4.2.1
+* *Lua Version:* 5.15
 
 # Important Build Information and Limitations
 * Linux and MacOS builds are not currently directly supported. There are various projects to build for linux which seem to have been successful. See CCOSS forks for more details.
