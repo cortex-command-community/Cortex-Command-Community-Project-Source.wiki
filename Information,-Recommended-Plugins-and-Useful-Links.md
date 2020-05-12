@@ -11,7 +11,7 @@
 * [Old CC Version Lua Data Objects](http://wiki.datarealms.com/LuaDocs/Index) - The old DRL wiki for CC lua objects. It won't be perfectly up-to-date but it can still be useful for its ease-of-access
 
 # Useful Information
-* *C++ Version:* C++98
+* *C++ Version:* C++14
 * *Allegro Version:* 4.4.2.1
 
 # Important Build Information and Limitations
