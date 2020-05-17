@@ -13,7 +13,7 @@
 
 # Useful Information
 * *C++ Version:* C++14
-* *Allegro Version:* 4.4.2.1
+* *Allegro Version:* 4.2.3 (custom build)
 * *Lua Version:* 5.15
 
 # Important Build Information and Limitations
