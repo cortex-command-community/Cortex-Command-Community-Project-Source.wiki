@@ -1,7 +1,7 @@
-# Recommended VS 2017 Plugins
+# Recommended VS 2019 Plugins
 * [CodeMaid](http://www.codemaid.net/) - Provides a function list and code cleaning tools
-* [CppTripleSlash](https://marketplace.visualstudio.com/items?itemName=tcbhat.CppTripleSlash-xmldoccommentsforc) - Provides a shortcut for auto-generating comment blocks we can use for our documentation
-* [SonarLint](https://marketplace.visualstudio.com/items?itemName=SonarSource.SonarLintforVisualStudio2017) - Provides a great integrated Linter to point out code smells and errors, there are currently tons of them in the codebase!
+* [CppTripleSlash](https://marketplace.visualstudio.com/items?itemName=tcbhat.CppTripleSlash-xmldoccommentsforc) - Provides a shortcut for auto-generating comment blocks we can use for our documentation. NOTE - this is built into VS 2019 now, but still useful for 2017)
+* [SonarLint](https://marketplace.visualstudio.com/items?itemName=SonarSource.SonarLintforVisualStudio2019) - Provides a great integrated Linter to point out code smells and errors, there are currently tons of them in the codebase!
 
 # Useful Links #
 * [Doxygen Documentation](http://www.doxygen.nl/manual/index.html) - Our documentation generation tool. Look in the *Documenting the code* section if you need examples.
@@ -17,8 +17,6 @@
 * *Lua Version:* 5.15
 
 # Important Build Information and Limitations
-* Linux and MacOS builds are not currently directly supported. There are various projects to build for linux which seem to have been successful. See CCOSS forks for more details.
-
+* Linux and MacOS builds are not currently directly supported. There are various projects to build for linux which seem to have been successful. See forks for more details.
 * All source and binary dependencies required to build the project are included.
-
 * This version uses a slightly modified version of Allegro. The only difference from the original is a custom window borderless mode implemented to fix fullscreen issues. If you're gonna rebuild Allegro you'll probably need to disable custom calls in FrameMan.
