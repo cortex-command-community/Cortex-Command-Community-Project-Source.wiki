@@ -10,6 +10,7 @@
 * [Luabind Documentation](https://github.com/luabind/luabind/wiki/Docs) - Our current lua-binding solution
 * [Sol3 Documentation](https://sol2.readthedocs.io/en/latest/index.html) - Our potential future lua-binding solution
 * [Old CC Version Lua Data Objects](http://wiki.datarealms.com/LuaDocs/Index) - The old DRL wiki for CC lua objects; it won't be perfectly up-to-date but it can still be useful for its ease-of-access
+* [Weegee's Script Toolbox](https://github.com/weegee720/Cortex-Command-Community-Project-Toolbox) - A repo with some useful CC related tools
 
 # Useful Information
 * *C++ Version:* C++14
