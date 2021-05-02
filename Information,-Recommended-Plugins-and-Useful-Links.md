@@ -18,6 +18,6 @@
 * *Lua Version:* 5.15
 
 # Important Build Information and Limitations
-* Linux and MacOS builds are not currently directly supported. There are various projects to build for linux which seem to have been successful. See forks for more details.
+* MacOS builds are not currently directly supported.
 * All source and binary dependencies required to build the project are included.
 * This version uses a slightly modified version of Allegro. The only difference from the original is a custom window borderless mode implemented to fix fullscreen issues. If you're gonna rebuild Allegro you'll probably need to disable custom calls in FrameMan.
