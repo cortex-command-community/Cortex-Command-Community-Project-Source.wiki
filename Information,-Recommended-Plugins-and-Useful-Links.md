@@ -13,9 +13,9 @@
 * [Weegee's Script Toolbox](https://github.com/weegee720/Cortex-Command-Community-Project-Toolbox) - A repo with some useful CC related tools
 
 # Useful Information
-* *C++ Version:* C++14
-* *Allegro Version:* 4.2.3 (custom build)
-* *Lua Version:* 5.15
+* *C++ Version:* C++17
+* *Allegro Version:* 4.4.3.1 (custom build)
+* *Lua Version:* 5.1.4 with MoonJIT 2.2.0
 
 # Important Build Information and Limitations
 * MacOS builds are not currently directly supported.
