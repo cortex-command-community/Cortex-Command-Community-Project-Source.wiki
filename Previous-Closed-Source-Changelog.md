@@ -1,4 +1,5 @@
-**NOTE:** Everything in this changelog is work done by @weegee while the game was still closed source. Due to differences in versioning and process, it is separated from the main changelog, which can be found [here](https://github.com/cortex-command-community/Cortex-Command-Community-Project-Source/blob/development/CHANGELOG.md).
+**NOTE:** Everything in this changelog is work done by weegee while the game was still closed source. Due to differences in versioning and process, it is separated from the main changelog, which can be found [here](https://github.com/cortex-command-community/Cortex-Command-Community-Project-Source/blob/development/CHANGELOG.md).
+You can find a download link for this version of the game (B33) [here](https://www.dropbox.com/s/oj71gt1tuc8unhe/CC_B33_A13.zip?dl=1).
 ***
 ### 27.01.2019
 * Working Networking multiplayer implementation.
