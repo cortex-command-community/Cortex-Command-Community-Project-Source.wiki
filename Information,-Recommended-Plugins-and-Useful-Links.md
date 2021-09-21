@@ -1,11 +1,10 @@
 # Recommended VS 2019 Plugins
-* [CodeMaid](http://www.codemaid.net/) - Provides a function list and code cleaning tools
-* [CppTripleSlash](https://marketplace.visualstudio.com/items?itemName=tcbhat.CppTripleSlash-xmldoccommentsforc) - Provides a shortcut for auto-generating comment blocks we can use for our documentation. NOTE - this is built into VS 2019 now, but still useful for 2017)
 * [SonarLint](https://marketplace.visualstudio.com/items?itemName=SonarSource.SonarLintforVisualStudio2019) - Provides a great integrated Linter to point out code smells and errors, there are currently tons of them in the codebase!
+* [CppTripleSlash](https://marketplace.visualstudio.com/items?itemName=tcbhat.CppTripleSlash-xmldoccommentsforc) - Provides a shortcut for auto-generating comment blocks we can use for our documentation. (NOTE - this is built into VS 2019 now, but still useful for 2017)
 
 # Useful Links #
 * [Doxygen Documentation](http://www.doxygen.nl/manual/index.html) - Our documentation generation tool. Look in the *Documenting the code* section if you need examples.
-* [FMOD Documentation](https://fmod.com/resources/documentation-api?version=2.0&page=welcome.html) - Our audio library
+* [FMOD Documentation](https://fmod.com/resources/documentation-api?version=2.02&page=welcome.html) - Our audio library
 * [Allegro Documentation](https://liballeg.org/stabledocs/en/allegro.html) - Our drawing library, as mentioned below we use a slightly customized version of it
 * [Luabind Documentation](https://github.com/luabind/luabind/wiki/Docs) - Our current lua-binding solution
 * [Sol3 Documentation](https://sol2.readthedocs.io/en/latest/index.html) - Our potential future lua-binding solution
