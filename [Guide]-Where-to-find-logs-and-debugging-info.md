@@ -18,7 +18,7 @@ To run the game in a terminal, open a terminal and run:
 
 ## Should the game crash
 
-In case the game crashes you may want to file a bug report. Please attach the following:
+In case the game crashes you may want to file a bug report (if it is something new, if it seems like a random crash ask on discord). Please attach the following:
 - LogConsole.txt (only if it contains anything)
 - LogLoading.txt (only if it exists and contains anything)
 - The stacktrace. This contains a lot of useful information (**only when running a debug build**). To obtain do:
