@@ -1,6 +1,7 @@
 # Recommended VS 2019 Plugins
 * [SonarLint](https://marketplace.visualstudio.com/items?itemName=SonarSource.SonarLintforVisualStudio2019) - Provides a great integrated Linter to point out code smells and errors, there are currently tons of them in the codebase!
 * [CppTripleSlash](https://marketplace.visualstudio.com/items?itemName=tcbhat.CppTripleSlash-xmldoccommentsforc) - Provides a shortcut for auto-generating comment blocks we can use for our documentation. (NOTE - this is built into VS 2019 now, but still useful for 2017)
+* [Double-Click Maximize](https://marketplace.visualstudio.com/items?itemName=VisualStudioPlatformTeam.Double-ClickMaximize) - Allows you to easily maximize docked windows by double-clicking their title bar. Not necessary but quite convenient.
 
 # Useful Links #
 * [Doxygen Documentation](http://www.doxygen.nl/manual/index.html) - Our documentation generation tool. Look in the *Documenting the code* section if you need examples.
