@@ -22,7 +22,15 @@ In case the game crashes you may want to file a bug report (if it is something n
 - LogConsole.txt (only if it contains anything)
 - LogLoading.txt (only if it exists and contains anything)
 - The stacktrace. This contains a lot of useful information (**only when running a debug build**). To obtain do:
+  
+  - If `coredumpctl` exists
+    - Run `coredumpctl list` and find the youngest entry for Cortex Command. If it says `missing` under COREFILE, you can stop here.
+    - Copy the `PID` of the entry. (Select it and use the middle mouse button to paste)
+    - if you have `gdb` installed: `coredumpctl -q debug [PID] -A "-ex 'bt full' --batch" > [filename]` to generate the stacktrace which 
+contains most of the useful information.
+  - Otherwise:
+    - check `ulimit -c` , if 0 set to `unlimited` by `ulimit -c unlimited`
+    - corefiles should be dumped in the working directory, usually named `core`
+    - get stacktrace by `gdb [CortexCommand] core`
 
-  - Run `coredumpctl list` and find the youngest entry for Cortex Command. If it says `missing` under COREFILE, you can stop here.
-  - Copy the `PID` of the entry. (Select it and use the middle mouse button to paste)
-  - if you have `gdb` installed: `coredumpctl -q debug [PID] -A "-ex 'bt full' --batch" > [filename]` to generate the stacktrace which contains most of the useful information.
+  - Or send the (compressed) corefiles on discord
