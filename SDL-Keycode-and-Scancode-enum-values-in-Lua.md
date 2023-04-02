@@ -3,10 +3,6 @@ Keycodes are accessed via the `Key` global table as follows:
 ```lua
 Key.SPACE;
 Key["SPACE"];
-
--- Note that digits cannot be accessed with the member operator, only by key.
-Key.1; -- Invalid
-Key["1"]; -- Valid
 ```
 **Always access the table by key or member! Avoid access by index!**
 
@@ -35,16 +31,16 @@ COMMA
 MINUS
 PERIOD
 SLASH
-0
-1
-2
-3
-4
-5
-6
-7
-8
-9
+K_0
+K_1
+K_2
+K_3
+K_4
+K_5
+K_6
+K_7
+K_8
+K_9
 COLON
 SEMICOLON
 LESS
@@ -58,32 +54,32 @@ RIGHTBRACKET
 CARET
 UNDERSCORE
 BACKQUOTE
-a
-b
-c
-d
-e
-f
-g
-h
-i
-j
-k
-l
-m
-n
-o
-p
-q
-r
-s
-t
-u
-v
-w
-x
-y
-z
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+L
+M
+N
+O
+P
+Q
+R
+S
+T
+U
+V
+W
+X
+Y
+Z
 CAPSLOCK
 F1
 F2
@@ -258,10 +254,6 @@ Scancodes are accessed via the `Scancode` global table as follows:
 ```lua
 Scancode.SPACE;
 Scancode["SPACE"];
-
--- Note that digits cannot be accessed with the member operator, only by key.
-Scancode.1; -- Invalid
-Scancode["1"]; -- Valid
 ```
 **Always access the table by key or member! Avoid access by index!**
 
@@ -296,16 +288,16 @@ W
 X
 Y
 Z
-1
-2
-3
-4
-5
-6
-7
-8
-9
-0
+K_1
+K_2
+K_3
+K_4
+K_5
+K_6
+K_7
+K_8
+K_9
+K_0
 RETURN
 ESCAPE
 BACKSPACE
