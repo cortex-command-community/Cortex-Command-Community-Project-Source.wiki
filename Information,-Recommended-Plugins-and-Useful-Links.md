@@ -16,6 +16,7 @@
 
 # Useful Information
 * *C++ Version:* C++20
+* *FMOD Version:* 2.2.13
 * *Allegro Version:* 4.4.3.1 (custom build)
 * *SDL Version:* 2.26.3.0
 * *Lua Version:* 5.1.4 with LuaJIT 2.1.0-beta3
