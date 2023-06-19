@@ -4,6 +4,23 @@
 <img width="981" alt="Adding Source remote" src="https://github.com/cortex-command-community/Cortex-Command-Community-Project-Source/assets/73866773/c5f479c9-173e-40ae-b772-1ed50d269254">
 <img width="978" alt="Remotes example" src="https://github.com/cortex-command-community/Cortex-Command-Community-Project-Source/assets/73866773/0ec8e51f-8be3-4020-be7c-2e9bd3e50d62">
 
+```sh
+
+USAGE="Usage: transferIssues <source-repo> <destination-repo> \n\nInputs:
+    \n\tsource-repo     [HOST/]OWNER/REPO
+    \n\ttarget-repo     [HOST/]OWNER/REPO
+"
+# --- Option processing --------------------------------------------
+if [ $# != 2 ] ; then
+    echo -e $USAGE
+    exit 1;
+fi
+
+gh issue list -s all -L 500 -R $1 --json number | \
+    jq -r '.[] | .number' | \
+    xargs -I% gh issue transfer % $2
+```
+
 
 Sources:
 
