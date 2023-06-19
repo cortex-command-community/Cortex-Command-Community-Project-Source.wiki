@@ -18,7 +18,7 @@ While we could technically merge the Data repository into the existing Source, i
 
 
 
-#### Repository Settings:
+#### Repository Settings
 
 The following settings will need to be updated/reenabled on the new repository:
 - Branch Protection
