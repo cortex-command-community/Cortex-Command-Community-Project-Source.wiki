@@ -1,9 +1,6 @@
-
-# Migrating the Community Project to a Monorepo
-
 ## Intro
 
-[ Note: I use the terms "Source" and "Data" here to explicitly refer to the `Cortex-Command-Community-Project-Source` and `Cortex-Command-Community-Project-Data`repositories. Note capitalisation of each term, which means the repos themselves. Any other mention of "source" refers to "the source of". ]
+[ Note: I use the terms "Source" and "Data" here to explicitly refer to the `Cortex-Command-Community-Project-Source` and `Cortex-Command-Community-Project-Data`repositories. Note the capitalisation of each term, which means the repos themselves. Any other mention of "source" refers to "the source of". ]
 
 #### Requirements
 - Both repositories should be prepared for the migration by bringing their `master` branches up to date. 
