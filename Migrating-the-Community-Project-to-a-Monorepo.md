@@ -104,7 +104,7 @@ Example:
 
 To the best of my understanding, the Projects and Milestones that we have in the Source repo are stored as part of the `Cortex-Command-Community` org, and should be fine. 
 
-## Sources:
+## Sources
 
 Merging two Git Repositories:  
 https://stackoverflow.com/questions/1425892/how-do-you-merge-two-git-repositories
