@@ -1,18 +1,96 @@
 
+# Migrating the Community Project to a Monorepo
+
+## Intro
+
+[ Note: I use the terms "Source" and "Data" here to explicitly refer to the `Cortex-Command-Community-Project-Source` and `Cortex-Command-Community-Project-Data`repositories. Note capitalisation of each term, which means the repos themselves. Any other mention of "source" refers to "the source of". ]
+
+#### Requirements
+- Both repositories should be prepared for the migration by bringing their `master` branches up to date. 
+
+  I haven't tested bringing over multiple, non-master branches, so I strongly recommmend that any code to be migrated is merged before starting and that all other branches are abandoned/recreated. 
+  
+  This constitutes a large amount of work on its own and will require the completion and closing of all existing PRs and a review of in-progress/draft branches.
+
+- The creation of a new Repository in the `Cortex-Command-Community` organisation, to act as the new monorepo hosting the game's source code and data. 
+While we could technically merge the Data repository into the existing Source, it would be significantly cleaner to start fresh, rather than run into issues renaming and retargeting remotes.
+
+    This article assumes this is the case, and provides information to remedy any common issues with this clean-slate approach.
+
+    (* Please make it something simple like `Cortex-Command-Community-Project` ty)
+
+
+
+#### Repository Settings:
+
+The following settings will need to be updated/reenabled on the new repository:
+- Branch Protection
+- Issues
+- Actions (General) -> Workflow permissions -> Read & Write
+- Secrets
+- Webhooks (Discord Integration)
+
+All other settings are mostly out of my purview as I'm not responsible for managing them. Only those required for POC were tested.
+
+The majority of the user permissions should be handled by the organisation-level permission groups already implemented. 
+
+## Migrating Code and Commit History
+
+Having created the new repository to act as the monorepo (as described above) we can [follow this post as a reference](https://stackoverflow.com/questions/1425892/how-do-you-merge-two-git-repositories
+) to merge both repositories' code and retain their commit history.
+
+I was more comfortable with Fork for portions of this, so I used it to add the two remotes as shown:
+
+- Add a new remote to the new repository
 <img width="981" alt="Adding new remotes" src="https://github.com/cortex-command-community/Cortex-Command-Community-Project-Source/assets/73866773/6f29db7f-5940-4fa7-b995-12af09376914">
-<img width="978" alt="Adding Data remote" src="https://github.com/cortex-command-community/Cortex-Command-Community-Project-Source/assets/73866773/8fc40d70-fab9-4e25-9d73-193d10dc9bea">
+- Add each repo via their URL
 <img width="981" alt="Adding Source remote" src="https://github.com/cortex-command-community/Cortex-Command-Community-Project-Source/assets/73866773/c5f479c9-173e-40ae-b772-1ed50d269254">
+- After fetching both remotes (usually automatic when they're added, right-click on em if it's not) we should be able to see the list of all branches in both Source and Data remote repositories. 
 <img width="978" alt="Remotes example" src="https://github.com/cortex-command-community/Cortex-Command-Community-Project-Source/assets/73866773/0ec8e51f-8be3-4020-be7c-2e9bd3e50d62">
 
-```sh
 
-USAGE="Usage: transferIssues <source-repo> <destination-repo> \n\nInputs:
-    \n\tsource-repo     [HOST/]OWNER/REPO
-    \n\ttarget-repo     [HOST/]OWNER/REPO
-"
+#### Merging the remotes 
+As noted in the StackOverflow post, we need to use the `--allow-unrelated-histories` flag when merging, and the Fork UI doesn't support this (as far as I'm aware). 
+Opening the monorepo in terminal we can start the Source merge using:
+```sh
+git merge --allow-unrelated-histories source/master
+```
+
+This is expected to conflict, but that can be resolved as below. This will drop all the files from the Cortex-Command-Community-Project-Source repo into the top level of the new monorepo. 
+
+We can repeat this process with the Data repo (again resolving merge conflicts) to unify the two, preserving their git history. 
+
+```sh
+git merge --allow-unrelated-histories data/master
+```
+
+
+#### Merge Conflicts
+The merge can be resolved and committed either through the command line or via Fork once it's initiated. After triggering the merge as above, I switched to Fork and resolved any merge conflicts there.
+
+Merge conflicts occurred while merging the Data branch into the monorepo containing the Source files. 
+They included:
+- The `README.md`, which for simplicity's sake I concatenated. 
+- The `.gitignore`, which I also concatenated but could have largely been omitted given most of it was out of date.
+- The `CODEOWNERS` and `ISSUE_TEMPLATE` files in the `.github/` directory that are duplicated across both repos
+
+Merge conflicts while merging the Source repository files only occurred if there was an existing `.gitignore`/`README.md` generated by GitHub.
+
+## GitHub Issues
+
+A below is a template script for migrating all issues from one repo to another. This version expects it to be copied into a file (e.g. `transferIssues`) and invoked with two arguments, the two repositories to migrate between. 
+
+
+See [this](https://cli.github.com/manual/gh_issue) for a simple reference as to how to format those arguments. It's just `[HOST/]OWNER/REPO` but can take the full URL I believe.  
+e.g: `cortex-command-community/Cortex-Command-Community-Project-Data`
+
+**PLEASE NOTE: This script will *move* the issues, not duplicate them. Any issues this script migrates to a target repository will be *removed* from the source repository!**
+
+```sh
+USAGE="Usage: $0 <source-repo> <destination-repo>"
 # --- Option processing --------------------------------------------
 if [ $# != 2 ] ; then
-    echo -e $USAGE
+    echo $USAGE
     exit 1;
 fi
 
@@ -20,12 +98,21 @@ gh issue list -s all -L 500 -R $1 --json number | \
     jq -r '.[] | .number' | \
     xargs -I% gh issue transfer % $2
 ```
+[Must be run in the source repo, I think]
 
+Example:
+```sh
+./transferIssues cortex-command-community/Cortex-Command-Community-Project-Data cortex-command-community/Cortex-Command-Community-Project
+```
 
-Sources:
+To the best of my understanding, the Projects and Milestones that we have in the Source repo are stored as part of the `Cortex-Command-Community` org, and should be fine. 
 
-Merging two Git Repositories 
+## Sources:
+
+Merging two Git Repositories:  
 https://stackoverflow.com/questions/1425892/how-do-you-merge-two-git-repositories
 
-Bulk Issue Migration
-https://jloh.co/posts/bulk-migrate-issues-github-cli/
+Bulk Issue Migration:  
+https://jloh.co/posts/bulk-migrate-issues-github-cli/  
+(How the `gh issue` CLI works)  
+https://cli.github.com/manual/gh_issue
