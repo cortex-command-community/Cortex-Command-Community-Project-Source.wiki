@@ -132,6 +132,8 @@ Example:
 ```
 It's certainly possible just not implemented in this test. 
 
+If you're interested in adding the merged files to their own directory, it's as simple as creating a new directory and switching to it before merging the Source files in the [Merging the Remotes](https://github.com/cortex-command-community/Cortex-Command-Community-Project-Source/wiki/Migrating-the-Community-Project-to-a-Monorepo#merging-the-remotes) step.
+
 The StackOverflow post linked above follows a method where each repo's contents are placed into a dedicated directory.
 
 
