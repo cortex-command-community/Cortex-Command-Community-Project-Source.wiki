@@ -1,6 +1,7 @@
-## Intro
 
-[ **Note**: I use the terms "Source" and "Data" here to explicitly refer to the `Cortex-Command-Community-Project-Source` and `Cortex-Command-Community-Project-Data`repositories. Note the capitalisation of each term, which means the repos themselves. Any other mention of "source" refers to "the source of". ]
+*[ **Note**: I use the terms "Source" and "Data" here to explicitly refer to the `Cortex-Command-Community-Project-Source` and `Cortex-Command-Community-Project-Data`repositories. Note the capitalisation of each term, which means the repos themselves. Any other mention of "source" refers to "the source of". ]*
+
+## Setup
 
 #### Requirements
 - Both repositories should be prepared for the migration by bringing their `master` branches up to date. 
@@ -18,7 +19,7 @@ While we could technically merge the Data repository into the existing Source, i
 
 
 
-#### Repository Settings
+#### New Repository Settings
 
 The following settings will need to be updated/reenabled on the new repository:
 - Branch Protection
