@@ -98,6 +98,8 @@ gh issue list -s all -L 500 -R $1 --json number | \
 ```
 [Must be run in the source repo, I think]
 
+Hopefully available for download here: [transferIssues.sh](files/transferIssues.sh "Couldn't be loaded!")
+
 Example:
 ```sh
 ./transferIssues cortex-command-community/Cortex-Command-Community-Project-Data cortex-command-community/Cortex-Command-Community-Project
