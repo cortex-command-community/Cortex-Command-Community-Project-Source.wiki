@@ -36,7 +36,7 @@ The main motivations for these changes are:
 
     The issue is compounded when dealing with composite changes, which must somehow be recognised as a single batch to avoid double-incrementing the game version. 
 
-## New Versioning Scheme 
+## Updated Versioning Scheme 
 
 [See here for details](#New-Versioning-Scheme)
 Switch from `Pre-X` to proper semver
