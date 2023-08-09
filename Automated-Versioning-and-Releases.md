@@ -38,7 +38,7 @@ The main motivations for these changes are:
 
 ## Updated Versioning Scheme 
 
-[See here for details](New-Versioning-Scheme)
+[[See here for details|New-Versioning-Scheme]]
 Switch from `Pre-X` to proper semver
 
 Can either start from 1.0, or force push a tag to start at 5, it's fairly arbitrary. 
