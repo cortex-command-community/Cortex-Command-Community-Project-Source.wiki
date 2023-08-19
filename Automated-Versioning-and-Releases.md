@@ -5,11 +5,14 @@ Data Codebase
 Composite changes
 game version
 
-## Motivation
+<details>
+    <summary>
+        <h2> Motivation </h2>
+    </summary>
 
 The main motivations for these changes are:
 
-- #### Merging the Source and Data repositories so that changes that affect both of them are unified in single Pull Requests.
+- **Merging the Source and Data repositories so that changes that affect both of them are unified in single Pull Requests.**
 
     Currently, if Source changes are made that require follow-up Data changes then a PR must be opened, reviewed and merged separately in each repo (and vice versa)
 
@@ -25,7 +28,7 @@ The main motivations for these changes are:
     > Specifically, Data/Source changes will only conflict with commits against their respective codebase, so the inclusion of the Data codebase will not affect Source commit history.  
     If composite work experiences merge conflicts, those conflicts would occur in any case with the current setup. 
 
-- #### Achieving the unified codebase required to version the game as a whole
+- **Achieving the unified codebase required to version the game as a whole**
 
     When trying to version the packaged game, we run into an issue caused by two of its current features:
     - As discussed above, there is no strict synchronisation between the Source and Data codebases.  
@@ -37,7 +40,7 @@ The main motivations for these changes are:
 
     The issue is compounded when dealing with composite changes, which must somehow be recognised as a single batch to avoid double-incrementing the game version. 
 
-- #### Automate versioning and releases so we can easily distribute releases and test builds while preserving mod compatibility where possible
+- **Automate versioning and releases so we can easily distribute releases and test builds while preserving mod compatibility where possible**
 
     This is the main aim of the changes: to use the existing build workflows and automated change detection to regularly produce releases without manual input. 
 
@@ -48,6 +51,9 @@ The main motivations for these changes are:
     - Make development and testing builds available easily without external hosting links or the need to manually package them. This includes the possibility of alpha/beta release channels. 
 
     - Accurately update the game version whenever these releases are published, and track breaking changes to mods.
+
+
+</details>
 
 ## Updated Versioning Scheme 
 
