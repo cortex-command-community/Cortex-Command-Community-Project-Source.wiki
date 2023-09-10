@@ -104,9 +104,23 @@ This wiki page and linked sandbox repositories describe and demonstrate the proc
 
 ## Automated Releases
 
-Semantic Release
+These changes collectively enable us to automate new releases of the game, along with the associated version updates. 
 
-Follow-on from monorepo and auto versioning: 
+By scanning the formatted commits to a release branch, we can determine which version to release, generate release notes and publish release artefacts under this new release tag to GitHub.
+
+[Semantic Release](https://semantic-release.gitbook.io/semantic-release/) is an automated version management and package publishing tool that allows us to achieve these steps, via a convenient npm package and a `.releaserc.json` file. 
+
+#### Release Branches:  
+Releases are scoped to a branch
+
+#### Release Steps
+Semantic Release has been configured to perform several steps to version and publish a release, each of which has its own customisation:
+- **Analyse Commits**
+
+  Semantic Release reads the commit history and tags of the current branch 
+- **Generate Release Notes**
+- **Git**
+- **GitHub**
 
 The source of truth for which version the game is in changes to the git tags of each release commit (which includes the changes to the `c_VersionString` value). These 
 
